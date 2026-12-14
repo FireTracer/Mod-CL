@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite the paper listed in preferred-citation."
+type: software
+title: "Mod-CL: Modulation Consistency-based Contrastive Learning for Self-Supervised Automatic Modulation Classification"
+authors:
+  - family-names: Wang
+    given-names: Chenxu
+  - family-names: Wang
+    given-names: Shuang
+  - family-names: Han
+    given-names: Lirong
+  - family-names: Hu
+    given-names: Xinyu
+  - family-names: Mo
+    given-names: Hanlin
+  - family-names: Xing
+    given-names: Hantong
+  - family-names: Tegos
+    given-names: Sotiris A.
+  - family-names: Jiao
+    given-names: Licheng
+repository-code: "https://github.com/FireTracer/Mod-CL"
+url: "https://github.com/FireTracer/Mod-CL"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Modulation Consistency-based Contrastive Learning for Self-Supervised Automatic Modulation Classification"
+  authors:
+    - family-names: Wang
+      given-names: Chenxu
+    - family-names: Wang
+      given-names: Shuang
+    - family-names: Han
+      given-names: Lirong
+    - family-names: Hu
+      given-names: Xinyu
+    - family-names: Mo
+      given-names: Hanlin
+    - family-names: Xing
+      given-names: Hantong
+    - family-names: Tegos
+      given-names: Sotiris A.
+    - family-names: Jiao
+      given-names: Licheng
+  journal: "arXiv preprint arXiv:2605.11875"
+  year: 2026
+  url: "https://arxiv.org/abs/2605.11875"

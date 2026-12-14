@@ -1,0 +1,44 @@
+name: Sync README citations
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - CITATION.cff
+      - README.md
+      - README_zh-CN.md
+      - scripts/update_citations.py
+      - .github/workflows/sync-citations.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-citations-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install citation dependency
+        run: python -m pip install PyYAML==6.0.2
+      - name: Update both README citations
+        run: python scripts/update_citations.py
+      - name: Commit generated citations
+        run: |
+          git add -- README.md README_zh-CN.md
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: sync README citations from CITATION.cff"
+          git push

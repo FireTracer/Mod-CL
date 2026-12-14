@@ -1,0 +1,7 @@
+data/
+checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+TCOM-TPS-26-1418-R1-Final_LATEX/
+*.zip
