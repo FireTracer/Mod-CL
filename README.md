@@ -6,7 +6,7 @@ This repository provides the official implementation of the paper:
 
 **Modulation Consistency-based Contrastive Learning for Self-Supervised Automatic Modulation Classification**
 
-📄 Paper: [arXiv:2605.11875](https://arxiv.org/abs/2605.11875)
+📄 Paper: [IEEE TCOM: Modulation Consistency-based Contrastive Learning for Self-Supervised Automatic Modulation Classification](https://ieeexplore.ieee.org/document/11863576)
 
 ## Overview
 
